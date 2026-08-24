@@ -1,0 +1,6 @@
+[prompt]
+git_prefix = "("
+git_suffix = ")"
+show_exit_zero = true
+exit_prefix = "["
+exit_suffix = "]"
